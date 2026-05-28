@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+Frontend/node_modules/
+Backend/node_modules/
+
+# Next.js & Build Outputs
+.next/
+Frontend/.next/
+out/
+Frontend/out/
+build/
+dist/
+
+# Next.js local env files
+.env*.local
+
+# Editor & AI Tool Files
+.stitch/
+Frontend/.stitch/
+.sitch/
+Frontend/.sitch/
+AGENT.md
+CLAUDE.md
+AGENTS.md
+Frontend/AGENT.md
+Frontend/CLAUDE.md
+Frontend/AGENTS.md
+.rtk/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# System Files
+.DS_Store
+Thumbs.db
